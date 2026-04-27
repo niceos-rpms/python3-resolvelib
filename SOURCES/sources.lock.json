@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "python3-resolvelib-1.1.0.tar.gz",
+      "gost12": "fc68278c7dd5caf1c6c74d0bb5a04d2677fe7db0526f620ce8b9d74ae7d8a28e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "python3-resolvelib-1.1.0.tar.gz",
+      "remote_url": null,
+      "sha256": "660e2cef5342adfcdf2144539b4bfcba660682db3a8f3feb31d9ff153af8c461",
+      "size": 772503,
+      "token": "python3-resolvelib-1.1.0.tar.gz",
+      "wanted": "python3-resolvelib-1.1.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-resolvelib",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.1.0-1",
+    "name": "python3-resolvelib",
+    "release": "1",
+    "version": "1.1.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-resolvelib.spec",
+    "gost12": "f0d45921999c82267d0144e804b0d200bf2665e38eebfc6559ee515f3d510757",
+    "preprocessed_sha256": "987e54fa52e81ea90e99246ae39f0b087e728db39d0bd1d96ab0307d6abe0247",
+    "sha256": "b2c0cadf7af78e40a9d6f3973b5b8524035e8c15ee8c11f95554dad9f6ad7753"
+  }
+}
